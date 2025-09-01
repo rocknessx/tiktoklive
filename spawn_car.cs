@@ -901,4 +901,10 @@ private void AddCollisionBox(Vector3 position)
     {
         System.IO.File.AppendAllText(@"C:\GTA_Error_Logs.txt", DateTime.Now + ": " + message + Environment.NewLine);
     }
+
+    /**
+     * 
+    Burası deneme bölgesidir.
+    
+     **/
 }
